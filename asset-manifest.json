@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/alyshe-beauty-store/static/css/main.64571c54.css",
+    "main.js": "/alyshe-beauty-store/static/js/main.22430ad0.js",
+    "index.html": "/alyshe-beauty-store/index.html",
+    "main.64571c54.css.map": "/alyshe-beauty-store/static/css/main.64571c54.css.map",
+    "main.22430ad0.js.map": "/alyshe-beauty-store/static/js/main.22430ad0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.64571c54.css",
+    "static/js/main.22430ad0.js"
+  ]
+}
